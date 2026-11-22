@@ -31,3 +31,9 @@ alias ..="cd .."
 # Vim Aliases
 alias v="nvim"
 alias vi="nvim"
+
+# Opencode
+alias o="opencode"
+
+# Python Aliases
+alias a="source .venv/bin/activate"
