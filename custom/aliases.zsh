@@ -37,3 +37,8 @@ alias o="opencode"
 
 # Python Aliases
 alias a="source .venv/bin/activate"
+
+# tmux aliases
+alias mux="tmuxinator"
+alias nir="tmuxinator start nir"
+alias fpga="tmuxinator start fpga"
